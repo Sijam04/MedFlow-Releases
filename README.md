@@ -3,17 +3,34 @@
 <p align="center"><b>by Matiss</b></p>
 <p align="center">A calm study companion for medical and veterinary students.<br>Your timetable, tasks, revision and focus time in one place, inside scenery that is alive.</p>
 
-<p align="center"><a href="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.8.0-beta.1/MedFlow-0.8.0.dmg"><img src="images/download.svg" width="300" alt="Download for Mac"></a></p>
-<p align="center">Version 0.8.0 beta 1 · macOS 15 or later · 31 MB · free, no ads<br><a href="#install">How to install</a> · <a href="#when-macos-warns-you">When macOS warns you</a> · <a href="https://github.com/Sijam04/MedFlow-Releases/releases">All versions</a> · <a href="PRIVACY.md">Privacy</a></p>
+<p align="center"><a href="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.9.0-beta.1/MedFlow-0.9.0.dmg"><img src="images/download.svg" width="300" alt="Download for Mac"></a></p>
+<p align="center">Version 0.9.0 beta 1 · macOS 15 or later · 26 MB · free, no ads<br><a href="#install">How to install</a> · <a href="#when-macos-warns-you">When macOS warns you</a> · <a href="https://github.com/Sijam04/MedFlow-Releases/releases">All versions</a> · <a href="PRIVACY.md">Privacy</a></p>
 
 ![The MedFlow dashboard: Mount Fuji, today's lectures, tasks and study progress](images/overview.jpg)
 
 > **This is a beta.** It is an early version, so keep a backup of anything important. MedFlow organises studying. It is not a medical device and gives no clinical or veterinary advice. Never enter details of patients, animals or their owners.
 
+> **Do you have MedFlow 0.8.0?** It cannot update itself yet, so please replace it by hand **one last time**. Your data stays on your Mac: do not delete anything first. [Four steps](#from-080-one-last-time-by-hand)
+
+## New in 0.9.0
+- **Alarms you can rely on.** The end of a study session and of a break sounds on every page, with MedFlow minimised, behind other apps, or with its window closed. Choose sound, notification, both or silent, once or until you stop it.
+- **The timer in your menu bar**, with a small window to start, pause and skip.
+- **Weekly timetables** from Excel, CSV, HTML, PDF or a calendar file. You check every import first, and you can undo it.
+- **Your own MedFlow.** Rearrange every page, choose the page it opens with, and pick one of nine themes.
+- **Automatic sync** if you use an account.
+- **Updates inside the app.** MedFlow tells you about new versions and installs them when you say so.
+
+<table>
+  <tr>
+    <td width="34%" align="center"><img src="images/menu-bar.jpg" alt="The timer window under the menu bar"><br><b>In the menu bar</b></td>
+    <td width="66%" align="center"><img src="images/timetable.jpg" alt="Checking a weekly timetable before it is imported"><br><b>Checking a timetable before it is imported</b><br><br><img src="images/calendar.jpg" alt="The calendar in a green theme"><br><b>One of the nine themes</b></td>
+  </tr>
+</table>
+
 ## What MedFlow does
 
 **Plan your week**
-- See your timetable from Apple Calendar, a calendar link or a calendar file.
+- See your timetable from Apple Calendar, Google, Outlook or iCloud calendars, a calendar link, or a weekly file from your university.
 - Type tasks the way you say them, and see them as a list or a board.
 - Let the Study Planner suggest sessions in your free time, and move them before you accept.
 - Keep modules, lectures, deadlines and assessments together.
@@ -25,11 +42,11 @@
 
 **Focus**
 - Use a timer inside the scenery, in the window or full screen.
-- Build your own sessions, and choose the look and the sounds.
+- Build your own sessions, and choose the look and the sounds. Show the whole time, only the minutes, only the progress, or nothing.
 - See and control the song playing in Spotify (Mac).
 
 **Make it yours**
-- Arrange the dashboard, pick colours and text size, light or dark.
+- Arrange the dashboard and every other page, pick a theme and the text size, light or dark.
 - Everything works offline and without an account.
 
 ## Scenery that is alive
@@ -71,25 +88,40 @@ Petals land on the lake, koi come to your pointer, and the stars are real. Click
 MedFlow is being made for iPad and iPhone too. **There is no download for them yet.** These pictures come from Apple's simulator.
 
 <p align="center">
-  <img src="images/ipad.jpg" width="38%" alt="Dashboard on an iPad">
-  <img src="images/ipad-focus.jpg" width="37%" alt="Focus timer on an iPad at sunset">
-  <img src="images/iphone-tasks.jpg" width="11%" alt="Tasks on an iPhone">
-  <img src="images/iphone-focus.jpg" width="11%" alt="Focus timer on an iPhone at night">
+  <img src="images/ipad.jpg" width="29%" alt="Dashboard on an iPad">
+  <img src="images/ipad-focus.jpg" width="29%" alt="Focus page on an iPad">
+  <img src="images/iphone-tasks.jpg" width="19%" alt="Tasks on an iPhone">
+  <img src="images/iphone-focus.jpg" width="19%" alt="Focus timer on an iPhone at night">
 </p>
 <p align="center"><sub>All pictures show made-up data.</sub></p>
 
 ## What you need
 - **System:** macOS 15 Sequoia or later. Tested on macOS 27.2 only; if you use an older one, please say how it goes.
 - **Mac:** Apple Silicon (M1 or later). Tested on a MacBook Pro with M1 and 8 GB of memory. The app also contains a version for Intel Macs, but nobody has tried it yet.
-- **Internet:** only for calendar links, Moodle, Spotify covers and accounts.
+- **Internet:** only for calendar links, Moodle, Spotify covers, accounts and new versions.
 
 ## Install
-1. **[Download MedFlow-0.8.0.dmg](https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.8.0-beta.1/MedFlow-0.8.0.dmg)** and open it.
+1. **[Download MedFlow-0.9.0.dmg](https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.9.0-beta.1/MedFlow-0.9.0.dmg)** and open it.
 2. Drag **MedFlow** onto **Applications**.
 3. Open MedFlow from Applications. The first time, macOS stops it: see below.
 4. Choose **Continue without an account**.
 
-**Updating:** make a backup in MedFlow (Settings > Storage and backup), quit it, and drag the new version onto Applications. Your data stays. MedFlow cannot tell you about new versions yet; press **Watch > Custom > Releases** at the top of this page to get a message from GitHub.
+### From 0.8.0: one last time by hand
+1. In MedFlow 0.8.0, save a backup: **Settings > Storage and backup**. This is only for safety.
+2. Quit it: **MedFlow > Quit MedFlow** in the menu bar. Closing the window is not enough.
+3. [Download MedFlow-0.9.0.dmg](https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.9.0-beta.1/MedFlow-0.9.0.dmg), open it, drag **MedFlow** onto **Applications** and choose **Replace**.
+4. Open MedFlow. macOS stops it once more, as with the first installation: see [below](#when-macos-warns-you).
+
+Your records, settings, XP and achievements are kept outside the app, so replacing it does not touch them. MedFlow 0.9.0 also makes its own copy of them before it opens them. **Do not** use an uninstaller or a cleaning app, and do not delete MedFlow's folders in your Library: that would remove your data too.
+
+If you use an account, macOS may ask for your Mac's password once, so that the new version can read its own sign-in from the Keychain. Version 0.8.0 stays available under [All versions](https://github.com/Sijam04/MedFlow-Releases/releases).
+
+### From 0.9.0 on: inside MedFlow
+MedFlow looks here once a day. When there is a new version you see a quiet card on the Overview and a dot on the bell. Read what is new, then choose **Install Update**, or later, or not at all. It never interrupts a study session.
+- Every update is signed. MedFlow refuses one that is not, and keeps the version you have.
+- Your study records are not touched by an update.
+- Afterwards macOS may ask for your Mac's password once, so that the new version can read its own sign-in from the Keychain. MedFlow never sees that password.
+- You can switch the daily look off in Settings > About.
 
 ### When macOS warns you
 macOS says that it **could not verify MedFlow is free of malware**. It shows this for every app that Apple has not checked ("notarised"). That check needs a paid Apple membership, which this free beta does not have. So the warning does not mean that something was found, but it also means that Apple has not looked at the app.
@@ -99,7 +131,7 @@ macOS says that it **could not verify MedFlow is free of malware**. It shows thi
 2. Open **System Settings > Privacy & Security** and scroll down to Security.
 3. Next to MedFlow, press **Open Anyway** and confirm. The button is there for about an hour after you tried to open the app.
 
-You do this once for each version.
+You do this for the version you install by hand. MedFlow's own updates should not ask again.
 
 **Stop and delete the file if**
 - you got it from anywhere else, such as a chat, an email or another website,
@@ -114,11 +146,11 @@ Never switch off your Mac's protection for MedFlow, and do not follow instructio
 Open Terminal, paste this line and press Return:
 
 ```bash
-shasum -a 256 ~/Downloads/MedFlow-0.8.0.dmg
+shasum -a 256 ~/Downloads/MedFlow-0.9.0.dmg
 ```
 The result must begin with exactly this:
 ```
-213edbd2cf0e1ce82c7c51e6e96b304380569ea762ffe3ae8732560c7a32684f
+9842939b69c72fa1a6e96af09a28ed3a4b8057f5a46c379984cf5ce0dc4d62df
 ```
 </details>
 
@@ -132,12 +164,13 @@ The result must begin with exactly this:
 | ✅ Confirmed with made-up accounts | One account cannot read or change the data of another |
 | ⚠️ Limited | "Continue with Google" is open to invited testers only. For everybody else Google refuses it |
 | ❔ Not tested | Registering with an email address. The confirmation message will probably not reach you yet |
-| ❔ Not tested | Keeping two real devices in step |
+| ❔ Not tested | Keeping two real devices in step. It works in tests on one computer |
 
 ## Good to know
 - **Your data stays on your Mac** if you do not use an account. No ads, no tracking. See [PRIVACY.md](PRIVACY.md).
 - **Blackboard and Moodle** work through calendar links and files. MedFlow never asks for your university password.
-- **Not tested enough yet:** VoiceOver, moving things by hand, alarm sounds and syncing between devices.
+- **Not tested enough yet:** VoiceOver, moving things by hand, syncing between two real devices, alarms while a Mac sleeps, and timetable files from real universities. If yours is read wrongly, please say so, without sending names or other personal details.
+- **When your Mac sleeps**, no app can ring. MedFlow tells you as soon as it wakes up.
 - MedFlow is not an official product of any university.
 
 ## Found a problem?

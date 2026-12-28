@@ -1,5 +1,7 @@
 # Third-party notices
-MedFlow contains no third-party code, fonts, images or sounds. It uses Apple's own frameworks and SF Symbols, which stay under Apple's terms and may only be used in apps for Apple devices.
+The Mac app contains [Sparkle](https://sparkle-project.org) 2.11.1, which looks for and installs new versions. Copyright 2006 to 2017 Andy Matuschak, Elgato Systems GmbH, Kornel Lesiński, Mayur Pawashe, C.W. Betts, Petroules Corporation and Big Nerd Ranch. MIT licence, with parts by Colin Percival, Yuta Mori, Orson Peters and Mark Hamlin. The whole text is inside the app (`Contents/Resources/SparkleLicence.txt`) and in [Sparkle's repository](https://github.com/sparkle-project/Sparkle/blob/2.x/LICENSE). It is built from its unchanged source. The iPhone and iPad app does not contain it.
+
+Otherwise MedFlow contains no third-party code, fonts, images or sounds. It uses Apple's own frameworks and SF Symbols, which stay under Apple's terms and may only be used in apps for Apple devices.
 
 ## Data in the app
 | Data | Source | Terms |
