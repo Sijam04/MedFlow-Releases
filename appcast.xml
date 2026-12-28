@@ -1,0 +1,46 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>MedFlow</title>
+        <sparkle:bundleIdentifier>app.medflow.MedFlow</sparkle:bundleIdentifier>
+        <item>
+            <title>0.9.0</title>
+            <pubDate>Mon, 28 Dec 2026 00:45:27 +0200</pubDate>
+            <link>https://github.com/Sijam04/MedFlow-Releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# MedFlow 0.9.0 beta 1
+
+- **Alarms ring again.** The end of a study session and of a break always sounds, on any page, with MedFlow minimised, closed to the menu bar or behind another app. Choose sound, notification, both or silent, once or until you stop it. Every sound has a preview.
+- **The timer in your menu bar.** See the time left while you work in other apps, and start, pause or skip from a small window.
+- **Automatic sync.** With an account, changes travel by themselves between your devices. A small sign shows whether everything has arrived, and nothing you did offline is lost.
+
+## New
+- Timer looks: full, minimal, progress only or hidden. The running timer also shows on the Overview.
+- Import next week's timetable from Excel, CSV, HTML, PDF or a calendar file. Check it first, see what changed, and undo it.
+- Clearer help for Google, Outlook and iCloud calendars.
+- Rearrange, resize and hide the parts of every page, and choose the page MedFlow opens with.
+- Nine themes with a preview.
+- A new logo.
+- MedFlow tells you about new versions and installs them when you say so. Never during a study session.
+
+## Repaired
+- Sound previews were silent.
+- A session could be saved twice.
+- Two calendars with the same name replaced each other.
+- MedFlow felt slow after small changes: saving no longer holds up the screen.
+
+## Good to know
+- From 0.8.0 you install this version by hand once. Later versions can install themselves.
+- Your data stays where it is. MedFlow keeps a copy of it before a new version opens it for the first time.
+]]></description>
+            <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.9.0-beta.1/MedFlow-0.9.0.dmg" length="26063089" type="application/octet-stream" sparkle:edSignature="rF+G2WUXbHbLvSZ7Q7zGq2p879e5wRiCKyf+rtsjygsfbk6PaP2WAG6riFTFqhJbVF03sL7s2G1l2dfm42fGAw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 5qNl4lUaEBREdeRNSIXz5zlb7DOs6a5470laO7E9tUo3X5+VA1P+qKIzXB79MRzrH+cZzoC3zRztMokc2lSqCg==
+length: 2888
+-->
