@@ -1,9 +1,44 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>MedFlow</title>
         <sparkle:bundleIdentifier>app.medflow.MedFlow</sparkle:bundleIdentifier>
+        <item>
+            <title>0.10.0</title>
+            <pubDate>Tue, 29 Dec 2026 02:33:20 +0200</pubDate>
+            <link>https://github.com/Sijam04/MedFlow-Releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# MedFlow 0.10.0 beta 1
+
+- **Three new sceneries, free for everyone.** Rainy Kyoto, Norwegian Fjord and Cloud Forest, painted scenes in morning, day, evening and night. The water ripples when you touch it, rain falls in Kyoto, the waterfall runs, and there are real stars and Moon, with imagined northern lights over the fjord.
+- **Modules and your own PDFs.** A library of module cards, a page for each module, and lecture notes you can add, read, search, highlight and share.
+- **Study Assistant.** Chat about pages from your own documents, on your device. It needs Apple Intelligence.
+
+## New
+- Scenery page with favourites, preview and settings for rain, mist, season and sky.
+- University pages for KMMS and UNIC, and Optime for veterinary students. These are new and still being tried out: tell us if signing in does not work.
+- Calendar with repeating events, colours, reminders and search.
+- Library with your own folders and previews.
+- Arrange the sidebar your way.
+- Wellbeing and Journal with templates, drafts and reminders.
+- Notifications by kind, with quiet hours.
+- A daily medical fact with its source.
+- A new logo.
+
+## Good to know
+- Your data stays where it is. MedFlow keeps a copy of it before a new version opens it for the first time.
+]]></description>
+            <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.10.0-beta.1/MedFlow-0.10.0.dmg" length="31680616" type="application/octet-stream" sparkle:edSignature="ZZs6w+rWX6mVl4BO6/iCaOIlzbWIO9fefn/DKa9BZrrXoOMbEZLM60TxREjDC4SER6ZcIuPP/Cgvhxcqewz1Cg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.10.0-beta.1/MedFlow3-2.delta" sparkle:deltaFrom="2" length="8540674" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="24" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="m8ahhpwgOBN1/5xzW5bCcrunkzeprgmPHy19FYOGJoi3kBudXrY+EUZ4g8YDNAt811QpJKI5Lx31zVGpbfmgAQ=="/>
+            </sparkle:deltas>
+        </item>
         <item>
             <title>0.9.0</title>
             <pubDate>Mon, 28 Dec 2026 00:45:27 +0200</pubDate>
@@ -37,10 +72,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 - From 0.8.0 you install this version by hand once. Later versions can install themselves.
 - Your data stays where it is. MedFlow keeps a copy of it before a new version opens it for the first time.
 ]]></description>
-            <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.9.0-beta.1/MedFlow-0.9.0.dmg" length="26063089" type="application/octet-stream" sparkle:edSignature="rF+G2WUXbHbLvSZ7Q7zGq2p879e5wRiCKyf+rtsjygsfbk6PaP2WAG6riFTFqhJbVF03sL7s2G1l2dfm42fGAw=="></enclosure>
+            <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.9.0-beta.1/MedFlow-0.9.0.dmg" length="26063089" type="application/octet-stream" sparkle:edSignature="rF+G2WUXbHbLvSZ7Q7zGq2p879e5wRiCKyf+rtsjygsfbk6PaP2WAG6riFTFqhJbVF03sL7s2G1l2dfm42fGAw=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: 5qNl4lUaEBREdeRNSIXz5zlb7DOs6a5470laO7E9tUo3X5+VA1P+qKIzXB79MRzrH+cZzoC3zRztMokc2lSqCg==
-length: 2888
+</rss>
+<!-- sparkle-signatures:
+edSignature: hIkFCY3+2gLkszL7qoEYXHsNhFNows6FjtOXi9VD7pR6M5oxlulU1c+4DLJUJZO1mKEY9GDAVH59xnyO3qaWAg==
+length: 5427
 -->

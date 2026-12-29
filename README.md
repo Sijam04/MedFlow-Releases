@@ -3,22 +3,33 @@
 <p align="center"><b>by Matiss</b></p>
 <p align="center">A calm study companion for medical and veterinary students.<br>Your timetable, tasks, revision and focus time in one place, inside scenery that is alive.</p>
 
-<p align="center"><a href="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.9.0-beta.1/MedFlow-0.9.0.dmg"><img src="images/download.svg" width="300" alt="Download for Mac"></a></p>
-<p align="center">Version 0.9.0 beta 1 · macOS 15 or later · 26 MB · free, no ads<br><a href="#install">How to install</a> · <a href="#when-macos-warns-you">When macOS warns you</a> · <a href="https://github.com/Sijam04/MedFlow-Releases/releases">All versions</a> · <a href="PRIVACY.md">Privacy</a></p>
+<p align="center"><a href="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.10.0-beta.1/MedFlow-0.10.0.dmg"><img src="images/download.svg" width="300" alt="Download for Mac"></a></p>
+<p align="center">Version 0.10.0 beta 1 · macOS 15 or later · 32 MB · free, no ads<br><a href="#install">How to install</a> · <a href="#when-macos-warns-you">When macOS warns you</a> · <a href="https://github.com/Sijam04/MedFlow-Releases/releases">All versions</a> · <a href="PRIVACY.md">Privacy</a></p>
 
-![The MedFlow dashboard: Mount Fuji, today's lectures, tasks and study progress](images/overview.jpg)
+![The MedFlow dashboard: Rainy Kyoto, today's lectures, tasks and study progress](images/overview.jpg)
 
 > **This is a beta.** It is an early version, so keep a backup of anything important. MedFlow organises studying. It is not a medical device and gives no clinical or veterinary advice. Never enter details of patients, animals or their owners.
 
-> **Do you have MedFlow 0.8.0?** It cannot update itself yet, so please replace it by hand **one last time**. Your data stays on your Mac: do not delete anything first. [Four steps](#from-080-one-last-time-by-hand)
+> **Do you have MedFlow 0.9.0?** It updates itself: open it, read what is new on the Overview and choose **Install Update**. **0.8.0 or older:** replace it by hand once ([four steps](#from-080-by-hand)). Either way your data stays on your Mac.
 
-## New in 0.9.0
-- **Alarms you can rely on.** The end of a study session and of a break sounds on every page, with MedFlow minimised, behind other apps, or with its window closed. Choose sound, notification, both or silent, once or until you stop it.
-- **The timer in your menu bar**, with a small window to start, pause and skip.
-- **Weekly timetables** from Excel, CSV, HTML, PDF or a calendar file. You check every import first, and you can undo it.
-- **Your own MedFlow.** Rearrange every page, choose the page it opens with, and pick one of nine themes.
-- **Automatic sync** if you use an account.
-- **Updates inside the app.** MedFlow tells you about new versions and installs them when you say so.
+## New in 0.10.0
+- **Three new sceneries, free for everyone:** Rainy Kyoto, Norwegian Fjord and Cloud Forest, painted scenes in morning, day, evening and night. The water ripples when you touch it, rain falls in Kyoto and the waterfall runs.
+- **Modules and your own PDFs:** a card for every module, lecture notes you can add, read, search, highlight and share.
+- **Study Assistant:** chat about pages from your own documents, on your device. It needs Apple Intelligence.
+- **Calendar** with repeating events, colours and reminders, a **Library** with your own folders, and a sidebar you can arrange.
+- **Quicker and lighter:** pages open faster, an idle timer page does nothing, and MedFlow uses about half the memory.
+- **A new logo.**
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="images/kyoto.jpg" alt="A Japanese veranda and garden pond in the rain"><br><b>Rainy Kyoto</b></td>
+    <td width="50%" align="center"><img src="images/fjord.jpg" alt="Still water between snowy mountains with a red cabin"><br><b>Norwegian Fjord</b></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="images/forest.jpg" alt="A waterfall into a turquoise pool under a great tree"><br><b>Cloud Forest</b></td>
+    <td width="50%" align="center"><img src="images/modules.jpg" alt="Modules shown as cards"><br><b>Modules</b></td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -38,6 +49,7 @@
 **Revise**
 - Practise with your own questions: single best answer or short answer, with an optional time limit.
 - See your Anki reviews and what is due (Mac, with the free AnkiConnect add-on).
+- Ask the Study Assistant about pages from your own documents. It answers on your device and needs Apple Intelligence.
 - Prepare good study prompts and paste them into your own AI account. MedFlow itself sends nothing.
 
 **Focus**
@@ -50,7 +62,7 @@
 - Everything works offline and without an account.
 
 ## Scenery that is alive
-Petals land on the lake, koi come to your pointer, and the stars are real. Click around: every scene hides something.
+Petals land on the lake, koi come to your pointer, rain falls on the veranda and the stars are real. All places are free.
 
 <table>
   <tr>
@@ -87,34 +99,36 @@ Petals land on the lake, koi come to your pointer, and the stars are real. Click
 ### On iPad and iPhone
 MedFlow is being made for iPad and iPhone too. **There is no download for them yet.** These pictures come from Apple's simulator.
 
+<p align="center"><img src="images/ipad-scenery.jpg" width="70%" alt="The Cloud Forest on an iPad"></p>
 <p align="center">
   <img src="images/ipad.jpg" width="29%" alt="Dashboard on an iPad">
   <img src="images/ipad-focus.jpg" width="29%" alt="Focus page on an iPad">
   <img src="images/iphone-tasks.jpg" width="19%" alt="Tasks on an iPhone">
   <img src="images/iphone-focus.jpg" width="19%" alt="Focus timer on an iPhone at night">
+  <img src="images/iphone-kyoto.jpg" width="19%" alt="Rainy Kyoto on an iPhone">
 </p>
 <p align="center"><sub>All pictures show made-up data.</sub></p>
 
 ## What you need
 - **System:** macOS 15 Sequoia or later. Tested on macOS 27.2 only; if you use an older one, please say how it goes.
 - **Mac:** Apple Silicon (M1 or later). Tested on a MacBook Pro with M1 and 8 GB of memory. The app also contains a version for Intel Macs, but nobody has tried it yet.
-- **Internet:** only for calendar links, Moodle, Spotify covers, accounts and new versions.
+- **Internet:** only for calendar links, university pages, Moodle, Spotify covers, accounts and new versions.
 
 ## Install
-1. **[Download MedFlow-0.9.0.dmg](https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.9.0-beta.1/MedFlow-0.9.0.dmg)** and open it.
+1. **[Download MedFlow-0.10.0.dmg](https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.10.0-beta.1/MedFlow-0.10.0.dmg)** and open it.
 2. Drag **MedFlow** onto **Applications**.
 3. Open MedFlow from Applications. The first time, macOS stops it: see below.
 4. Choose **Continue without an account**.
 
-### From 0.8.0: one last time by hand
-1. In MedFlow 0.8.0, save a backup: **Settings > Storage and backup**. This is only for safety.
+### From 0.8.0: by hand
+1. In MedFlow, save a backup: **Settings > Storage and backup**. This is only for safety.
 2. Quit it: **MedFlow > Quit MedFlow** in the menu bar. Closing the window is not enough.
-3. [Download MedFlow-0.9.0.dmg](https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.9.0-beta.1/MedFlow-0.9.0.dmg), open it, drag **MedFlow** onto **Applications** and choose **Replace**.
+3. [Download MedFlow-0.10.0.dmg](https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.10.0-beta.1/MedFlow-0.10.0.dmg), open it, drag **MedFlow** onto **Applications** and choose **Replace**.
 4. Open MedFlow. macOS stops it once more, as with the first installation: see [below](#when-macos-warns-you).
 
-Your records, settings, XP and achievements are kept outside the app, so replacing it does not touch them. MedFlow 0.9.0 also makes its own copy of them before it opens them. **Do not** use an uninstaller or a cleaning app, and do not delete MedFlow's folders in your Library: that would remove your data too.
+Your records, settings, XP and achievements are kept outside the app, so replacing it does not touch them. MedFlow also makes its own copy of them before a new version opens them. **Do not** use an uninstaller or a cleaning app, and do not delete MedFlow's folders in your Library: that would remove your data too.
 
-If you use an account, macOS may ask for your Mac's password once, so that the new version can read its own sign-in from the Keychain. Version 0.8.0 stays available under [All versions](https://github.com/Sijam04/MedFlow-Releases/releases).
+If you use an account, macOS may ask for your Mac's password once, so that the new version can read its own sign-in from the Keychain. Earlier versions stay available under [All versions](https://github.com/Sijam04/MedFlow-Releases/releases).
 
 ### From 0.9.0 on: inside MedFlow
 MedFlow looks here once a day. When there is a new version you see a quiet card on the Overview and a dot on the bell. Read what is new, then choose **Install Update**, or later, or not at all. It never interrupts a study session.
@@ -146,11 +160,11 @@ Never switch off your Mac's protection for MedFlow, and do not follow instructio
 Open Terminal, paste this line and press Return:
 
 ```bash
-shasum -a 256 ~/Downloads/MedFlow-0.9.0.dmg
+shasum -a 256 ~/Downloads/MedFlow-0.10.0.dmg
 ```
 The result must begin with exactly this:
 ```
-9842939b69c72fa1a6e96af09a28ed3a4b8057f5a46c379984cf5ce0dc4d62df
+13902ddd432752fa15f6719465b09c4317e7390b54916bc295f6415c77eabd9e
 ```
 </details>
 
@@ -168,8 +182,8 @@ The result must begin with exactly this:
 
 ## Good to know
 - **Your data stays on your Mac** if you do not use an account. No ads, no tracking. See [PRIVACY.md](PRIVACY.md).
-- **Blackboard and Moodle** work through calendar links and files. MedFlow never asks for your university password.
-- **Not tested enough yet:** VoiceOver, moving things by hand, syncing between two real devices, alarms while a Mac sleeps, and timetable files from real universities. If yours is read wrongly, please say so, without sending names or other personal details.
+- **Blackboard and Moodle** work through calendar links and files. You can also open your university's own pages inside MedFlow and sign in there yourself (new, still being tried out). MedFlow does not read or keep your university password.
+- **Not tested enough yet:** signing in to university pages inside MedFlow, the Study Assistant's answers, VoiceOver, moving things by hand, syncing between two real devices, alarms while a Mac sleeps, and timetable files from real universities. If yours is read wrongly, please say so, without sending names or other personal details.
 - **When your Mac sleeps**, no app can ring. MedFlow tells you as soon as it wakes up.
 - MedFlow is not an official product of any university.
 
