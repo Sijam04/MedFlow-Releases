@@ -4,7 +4,7 @@
 <p align="center">A calm study companion for medical and veterinary students.<br>Your timetable, tasks, revision and focus time in one place, inside scenery that is alive.</p>
 
 <p align="center"><a href="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.10.0-beta.1/MedFlow-0.10.0.dmg"><img src="images/download.svg" width="300" alt="Download for Mac"></a></p>
-<p align="center">Version 0.10.0 beta 1 · macOS 15 or later · 32 MB · free, no ads<br><a href="#install">How to install</a> · <a href="#when-macos-warns-you">When macOS warns you</a> · <a href="https://github.com/Sijam04/MedFlow-Releases/releases">All versions</a> · <a href="PRIVACY.md">Privacy</a></p>
+<p align="center">Version 0.10.0 beta 1 · macOS 15 or later · 33 MB · free, no ads<br><a href="#install">How to install</a> · <a href="#when-macos-warns-you">When macOS warns you</a> · <a href="https://github.com/Sijam04/MedFlow-Releases/releases">All versions</a> · <a href="PRIVACY.md">Privacy</a></p>
 
 ![The MedFlow dashboard: Rainy Kyoto, today's lectures, tasks and study progress](images/overview.jpg)
 
@@ -18,6 +18,7 @@
 - **Study Assistant:** chat about pages from your own documents, on your device. It needs Apple Intelligence.
 - **Calendar** with repeating events, colours and reminders, a **Library** with your own folders, and a sidebar you can arrange.
 - **Quicker and lighter:** pages open faster, an idle timer page does nothing, and MedFlow uses about half the memory.
+- **University timetable and lectures (new, still being tried out):** sign in to Optime Timetabler inside MedFlow to fetch your year, and bring your Blackboard lectures in under their own names.
 - **A new logo.**
 
 <table>
@@ -164,7 +165,7 @@ shasum -a 256 ~/Downloads/MedFlow-0.10.0.dmg
 ```
 The result must begin with exactly this:
 ```
-13902ddd432752fa15f6719465b09c4317e7390b54916bc295f6415c77eabd9e
+53e1a75290aa7570a53c63b06b1a482e4bb341e991bec00449f74eee1666d66c
 ```
 </details>
 
