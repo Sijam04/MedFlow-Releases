@@ -7,6 +7,48 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>MedFlow</title>
         <sparkle:bundleIdentifier>app.medflow.MedFlow</sparkle:bundleIdentifier>
         <item>
+            <title>0.11.1</title>
+            <pubDate>Fri, 01 Jan 2027 11:50:10 +0200</pubDate>
+            <link>https://github.com/Sijam04/MedFlow-Releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.11.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# MedFlow 0.11.1 beta 1
+
+- **One workspace for every module.** Your lectures on the left, and beside them the slides, recording, outcomes, your notes, a checklist and how confident you feel.
+- **Slides open in PowerPoint.** Or in Keynote, Word or MedFlow. Fetched once through your university sign-in and kept for offline use.
+- **A timetable that knows what is what.** TBLs, tutorials, practicals and clinical skills keep their kind, and classes find their module by course code.
+
+## New
+- Setup guide, "Get started" list, short tips and one page for all connections. Skip anything and come back later.
+- Your confidence in a lecture counts in the study plan and shows in Study Analytics.
+- Pin lectures, sort them six ways, and move through them with ⌥⌘↑ and ⌥⌘↓.
+- Merge a module that was imported twice; move activities that landed in the wrong module.
+- Lightweight mode for older devices.
+
+## Repaired
+- "System Examination" classes are no longer counted as exams.
+- Links into MedFlow no longer open a second window.
+- ⌘Q works while a sheet is open.
+- PowerPoint slides from Blackboard download as the real file and open in PowerPoint. Files that are not complete documents are refused instead of kept.
+- When your university says a file is not released yet, MedFlow says so instead of showing an empty page.
+- "Open in Blackboard" goes to the right course page.
+- A journal entry is kept even when you leave the page straight after typing.
+- The side panel of a deleted event closes by itself.
+
+## Good to know
+- Your data stays where it is. MedFlow keeps a copy of it before a new version opens it for the first time.
+- After this update your Mac may ask once for your login password, so that MedFlow can read its saved sign-in. Choose Always Allow.
+- Opening files straight from Blackboard is new. If your university's page is different, MedFlow shows the page, and you press its download button yourself.
+]]></description>
+            <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.11.1-beta.1/MedFlow-0.11.1.dmg" length="34485372" type="application/octet-stream" sparkle:edSignature="xLhCLvM4GyhJz+cUjYmoCh2ba+mgZrOHgORKX6UmWZLSmyoY6UHaC5IJueUY+hN4QwREYI+cTkBoybNcbT5GBQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.11.1-beta.1/MedFlow12-10.delta" sparkle:deltaFrom="10" length="4929018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="24" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sbHqKoD04ssiEIEiA+oRveJ2eO7Tc4VYXUy+FXLBcsEjltqmdKbVxOK7N3pJR/YMVvaIo4qbeBcHOm90z3KFCQ=="/>
+                <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.11.1-beta.1/MedFlow12-2.delta" sparkle:deltaFrom="2" length="11242718" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="24" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1+zaI9a+xYTSE91tW+/c7huqRDeNf6JD6ax+5d1DQz5ZeYwHn+gcjtBFeMxxwvXg/DEd3m43kH2LEC8WvUxwCw=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.10.0</title>
             <pubDate>Tue, 29 Dec 2026 18:07:45 +0200</pubDate>
             <link>https://github.com/Sijam04/MedFlow-Releases</link>
@@ -78,6 +120,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: P80V/w/8DbUyP/JGRsyqxjBK1qeTDM9qt+pgHJSXRheTcZVi2j6/t8L3K0A5jj6jZY//PtpFaClwMA3xGxqeAA==
-length: 5643
+edSignature: PS1QEqv47zI+v0YKSMU5hinMqzvNvMretLzJ//sC6lw3xYRwH8FfLDoKX/nCUl30PIZjnGUF3ZKFlM3CjCRdCg==
+length: 9277
 -->
