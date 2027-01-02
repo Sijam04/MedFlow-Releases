@@ -3,14 +3,17 @@
 <p align="center"><b>by Matiss</b></p>
 <p align="center">A calm study companion for medical and veterinary students.<br>Your timetable, tasks, revision and focus time in one place, inside scenery that is alive.</p>
 
-<p align="center"><a href="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.11.2-beta.1/MedFlow-0.11.2.dmg"><img src="images/download.svg" width="300" alt="Download for Mac"></a></p>
-<p align="center">Version 0.11.2 beta 1 · macOS 15 or later · 40 MB · free, no ads<br><a href="#install">How to install</a> · <a href="#when-macos-warns-you">When macOS warns you</a> · <a href="https://github.com/Sijam04/MedFlow-Releases/releases">All versions</a> · <a href="PRIVACY.md">Privacy</a></p>
+<p align="center"><a href="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.11.3-beta.1/MedFlow-0.11.3.dmg"><img src="images/download.svg" width="300" alt="Download for Mac"></a></p>
+<p align="center">Version 0.11.3 beta 1 · macOS 15 or later · 40 MB · free, no ads<br><a href="#install">How to install</a> · <a href="#when-macos-warns-you">When macOS warns you</a> · <a href="https://github.com/Sijam04/MedFlow-Releases/releases">All versions</a> · <a href="PRIVACY.md">Privacy</a></p>
 
 ![The MedFlow dashboard: Rainy Kyoto, today's lectures, tasks and study progress](images/overview.jpg)
 
 > **This is a beta.** It is an early version, so keep a backup of anything important. MedFlow organises studying. It is not a medical device and gives no clinical or veterinary advice. Never enter details of patients, animals or their owners.
 
-> **Do you have MedFlow 0.9.0, 0.10.0 or 0.11.1?** It updates itself: open it, read what is new on the Overview and choose **Install Update**. **0.8.0 or older:** replace it by hand once ([four steps](#from-080-by-hand)). Either way your data stays on your Mac.
+> **Do you have MedFlow 0.9.0, 0.10.0, 0.11.1 or 0.11.2?** It updates itself: open it, read what is new on the Overview and choose **Install Update**. **0.8.0 or older:** replace it by hand once ([four steps](#from-080-by-hand)). Either way your data stays on your Mac.
+
+## New in 0.11.3
+- **Slides download by themselves for every lecture.** MedFlow now waits while Blackboard is still preparing a large file, and tries the download button again if needed, instead of asking you to press it yourself.
 
 ## New in 0.11.2
 - **Two new sceneries, free for everyone:** Omodos, Cyprus — Village Lane and Vecrīga, Latvia — Old Town Rooftops. Each is painted for morning, day, evening and night, with the real night sky of the place, lanterns and windows you can switch on, leaves and flowers in the wind, a village cat that purrs, and a few things to discover.
@@ -136,7 +139,7 @@ MedFlow is being made for iPad and iPhone too. **There is no download for them y
 - **Internet:** only for calendar links, university pages, Moodle, Spotify covers, accounts and new versions.
 
 ## Install
-1. **[Download MedFlow-0.11.1.dmg](https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.11.2-beta.1/MedFlow-0.11.2.dmg)** and open it.
+1. **[Download MedFlow-0.11.1.dmg](https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.11.3-beta.1/MedFlow-0.11.3.dmg)** and open it.
 2. Drag **MedFlow** onto **Applications**.
 3. Open MedFlow from Applications. The first time, macOS stops it: see below.
 4. Choose **Continue without an account**.
@@ -144,7 +147,7 @@ MedFlow is being made for iPad and iPhone too. **There is no download for them y
 ### From 0.8.0: by hand
 1. In MedFlow, save a backup: **Settings > Storage and backup**. This is only for safety.
 2. Quit it: **MedFlow > Quit MedFlow** in the menu bar. Closing the window is not enough.
-3. [Download MedFlow-0.11.1.dmg](https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.11.2-beta.1/MedFlow-0.11.2.dmg), open it, drag **MedFlow** onto **Applications** and choose **Replace**.
+3. [Download MedFlow-0.11.1.dmg](https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.11.3-beta.1/MedFlow-0.11.3.dmg), open it, drag **MedFlow** onto **Applications** and choose **Replace**.
 4. Open MedFlow. macOS stops it once more, as with the first installation: see [below](#when-macos-warns-you).
 
 Your records, settings, XP and achievements are kept outside the app, so replacing it does not touch them. MedFlow also makes its own copy of them before a new version opens them. **Do not** use an uninstaller or a cleaning app, and do not delete MedFlow's folders in your Library: that would remove your data too.

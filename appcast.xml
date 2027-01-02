@@ -7,6 +7,40 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>MedFlow</title>
         <sparkle:bundleIdentifier>app.medflow.MedFlow</sparkle:bundleIdentifier>
         <item>
+            <title>0.11.3</title>
+            <pubDate>Sat, 02 Jan 2027 08:34:24 +0200</pubDate>
+            <link>https://github.com/Sijam04/MedFlow-Releases</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>0.11.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[# MedFlow 0.11.3 beta 1
+
+- **Slides download by themselves for every lecture.** Press Slides and MedFlow fetches the file and opens it in PowerPoint. Before, it could give up while Blackboard was still preparing a large file the first time, and ask you to press the download button yourself. Now it waits, and tries the button again if needed.
+
+Also in this update, if you did not have 0.11.2:
+
+- **Two new sceneries: Omodos, Cyprus — Village Lane and Vecrīga, Latvia — Old Town Rooftops.** Each is painted four times, for morning, day, evening and night, and MedFlow blends between them. Stars, the Moon and planets show in the night sky of each place. Lanterns and windows switch on and off, vines, flowers and trees move in the wind, the village cat breathes and purrs, and chimneys smoke in Riga's cold months. Both are free, and your chosen scenery stays as it is.
+- **Discoveries.** Each new place hides three things, with optional discoveries and checked facts about the place, with their sources. Finding the two that connect the places unlocks "Two Homes, One Journey". Achievement notices now wait until a Focus session is over.
+- **Sounds.** Cicadas, distant church bells, a purring cat and a knock on a wooden door, each with its own volume and mute.
+
+- **Every slides file comes in.** Blackboard files that can be downloaded, such as "FHD Lecture Principles Embryology Slides", were skipped when a course was read. Press Refresh Blackboard once to bring them in.
+- **Slides are the lecture's slides.** "Narrated Slides" from Blackboard now count as recordings, so the Slides button opens the real lecture slides.
+- **Lecture slides find their lecture.** Slides that were not filed under a lecture are put under the one lecture with the same name.
+
+## Good to know
+- If your university has not released a file, or does not let you open it, MedFlow says so. This happens for some slides on Blackboard itself too.
+- Narrated slides open on your university's page, where the voice-over plays.
+]]></description>
+            <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.11.3-beta.1/MedFlow-0.11.3.dmg" length="39594741" type="application/octet-stream" sparkle:edSignature="y8d2xyGA4ca8PonXB9k6egs5eSWzewsvmfIK4Tu/eI/yY9fyE03nrr5Kk0Yp4eP6Epd7iGMM8w+fZ8RyAzkUCw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.11.3-beta.1/MedFlow14-13.delta" sparkle:deltaFrom="13" length="1611738" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="24" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="LjVj1rQTUTGWxUgN5EV8wYvYFFSbK1eqnXrE399yRwbBixdH4ORe2Lx0sbNXWmlP50UdVYZ0GCoH0n7wsJxkAw=="/>
+                <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.11.3-beta.1/MedFlow14-12.delta" sparkle:deltaFrom="12" length="7309958" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="24" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7BoQmcEhnKSNzG4q/x2pDm9rAktmwO1wLYBXG0UTczmUzCGe4f4S0bQ1he3tSLiKiddCW0E0o6otu38zoUbUCA=="/>
+                <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.11.3-beta.1/MedFlow14-10.delta" sparkle:deltaFrom="10" length="10089970" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="24" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IuNnIMkwJAxSlC3oFbvHohJYUNRLBbymcTgSeXQ4PMMPTr8OLTw+w9Kder/U06B7SsmHank/1xx8KwHzmxHvBA=="/>
+                <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.11.3-beta.1/MedFlow14-2.delta" sparkle:deltaFrom="2" length="16258286" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="24" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Hd6wEiRiWrJP4NY1UO/Ozc0vfCbH5yiwXoYDfDtoD1kBy1HV+P2Zj1f/gDsYhsNgzAkIVe9MMcnBpQDV0JvqBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.11.2</title>
             <pubDate>Fri, 01 Jan 2027 21:15:16 +0200</pubDate>
             <link>https://github.com/Sijam04/MedFlow-Releases</link>
@@ -77,43 +111,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
                 <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.11.1-beta.1/MedFlow12-2.delta" sparkle:deltaFrom="2" length="11242718" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="24" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="1+zaI9a+xYTSE91tW+/c7huqRDeNf6JD6ax+5d1DQz5ZeYwHn+gcjtBFeMxxwvXg/DEd3m43kH2LEC8WvUxwCw=="/>
             </sparkle:deltas>
         </item>
-        <item>
-            <title>0.10.0</title>
-            <pubDate>Tue, 29 Dec 2026 18:07:45 +0200</pubDate>
-            <link>https://github.com/Sijam04/MedFlow-Releases</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>0.10.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# MedFlow 0.10.0 beta 1
-
-- **Three new sceneries, free for everyone.** Rainy Kyoto, Norwegian Fjord and Cloud Forest, painted scenes in morning, day, evening and night. The water ripples when you touch it, rain falls in Kyoto, the waterfall runs, and there are real stars and Moon, with imagined northern lights over the fjord.
-- **Modules and your own PDFs.** A library of module cards, a page for each module, and lecture notes you can add, read, search, highlight and share.
-- **Study Assistant.** Chat about pages from your own documents, on your device. It needs Apple Intelligence.
-
-## New
-- Scenery page with favourites, preview and settings for rain, mist, season and sky.
-- University timetable: sign in to Optime Timetabler inside MedFlow and it fetches your year, then looks for changes every day. New: tell us if signing in or importing does not work.
-- Blackboard: university pages for KMMS and UNIC, and your lectures under their own names with slides, recording and outcomes buttons. Also new: some modules may need scanning again.
-- Calendar with repeating events, colours, reminders and search.
-- Library with your own folders and previews.
-- Arrange the sidebar your way.
-- Wellbeing and Journal with templates, drafts and reminders.
-- Notifications by kind, with quiet hours.
-- A daily medical fact with its source.
-- A new logo.
-
-## Good to know
-- Your data stays where it is. MedFlow keeps a copy of it before a new version opens it for the first time.
-]]></description>
-            <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.10.0-beta.1/MedFlow-0.10.0.dmg" length="32941479" type="application/octet-stream" sparkle:edSignature="fvQiesiYBrShVbwJgGDeaB4xSHc8UFRCE9aQJLoEmQWlfeDS10Dn/3rQAM8ec1mfb+QOftB6FLPzVWIC1zOuDw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/Sijam04/MedFlow-Releases/releases/download/v0.10.0-beta.1/MedFlow10-2.delta" sparkle:deltaFrom="2" length="9660366" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="24" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/RkIYggl+kl1CLEGbZIgWRG6q0vPYakcUm/Jijy9dH2yFQPilvD24IcZ+kPUZGSR4WhpPAX8VN5p/O0cmpkLAg=="/>
-            </sparkle:deltas>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: JOCoEqZ9xNQExhAQli2JIa9lao9Bp+MFFY6WfxJCBM2s3RLz8zZ61Wb0dhM/ynXnSn6Pb/9ICnHGJYdYiMySBw==
-length: 10662
+edSignature: Xu1DXRtq1INjU8sfbkIVJCzLreeG/ivmjtK9DlvGPentK0ymuVqrypJjLZrOpvMjGaQXcDCPLy39861Xuk+0BA==
+length: 12436
 -->
